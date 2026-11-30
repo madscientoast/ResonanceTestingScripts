@@ -1,0 +1,122 @@
+{
+    "L1_01": {
+        "num": 1,
+        "mass": 180.0,
+        "frequency": 113.51,
+        "youngs_modulus": 160.646047
+    },
+    "L1_02": {
+        "num": 2,
+        "mass": 183.5,
+        "frequency": 112.0,
+        "youngs_modulus": 159.4415122
+    },
+    "L1_03": {
+        "num": 3,
+        "mass": 175.8,
+        "frequency": 112.0,
+        "youngs_modulus": 152.7510509
+    },
+    "L1_04": {
+        "num": 4,
+        "mass": 174.0,
+        "frequency": 113.51,
+        "youngs_modulus": 155.2911787
+    },
+    "L1_05": {
+        "num": 5,
+        "mass": 173.1,
+        "frequency": 113.51,
+        "youngs_modulus": 154.4879485
+    },
+    "L1_06": {
+        "num": 6,
+        "mass": 175.0,
+        "frequency": 112.0,
+        "youngs_modulus": 152.0559381
+    },
+    "L1_07": {
+        "num": 7,
+        "mass": 179.6,
+        "frequency": 112.0,
+        "youngs_modulus": 156.052837
+    },
+    "L1_08": {
+        "num": 8,
+        "mass": 169.7,
+        "frequency": 113.51,
+        "youngs_modulus": 151.4535232
+    },
+    "L1_09": {
+        "num": 9,
+        "mass": 174.0,
+        "frequency": 112.0,
+        "youngs_modulus": 151.187047
+    },
+    "L1_10": {
+        "num": 10,
+        "mass": 177.6,
+        "frequency": 112.0,
+        "youngs_modulus": 154.3150549
+    },
+    "L1_11": {
+        "num": 11,
+        "mass": 173.5,
+        "frequency": 112.0,
+        "youngs_modulus": 150.7526015
+    },
+    "L1_12": {
+        "num": 12,
+        "mass": 177.6,
+        "frequency": 110.52,
+        "youngs_modulus": 150.2636745
+    },
+    "L1_13": {
+        "num": 13,
+        "mass": 172.9,
+        "frequency": 110.52,
+        "youngs_modulus": 146.287102
+    },
+    "L1_14": {
+        "num": 14,
+        "mass": 175.0,
+        "frequency": 109.05,
+        "youngs_modulus": 144.1513385
+    },
+    "L1_16": {
+        "num": 16,
+        "mass": 176.0,
+        "frequency": 111.01,
+        "youngs_modulus": 150.2332851
+    },
+    "L1_17": {
+        "num": 17,
+        "mass": 176.1,
+        "frequency": 110.52,
+        "youngs_modulus": 148.9945556
+    },
+    "L1_18": {
+        "num": 18,
+        "mass": 179.4,
+        "frequency": 110.52,
+        "youngs_modulus": 151.7866172
+    },
+    "L1_20": {
+        "num": 20,
+        "mass": 169.6,
+        "frequency": 112.0,
+        "youngs_modulus": 147.3639263
+    },
+    "L1_25": {
+        "num": 25,
+        "mass": 174.9,
+        "frequency": 110.52,
+        "youngs_modulus": 147.9792605
+    },
+    "L1_26": {
+        "num": 26,
+        "mass": 167.9,
+        "frequency": 112.0,
+        "youngs_modulus": 145.8868114
+    }
+}

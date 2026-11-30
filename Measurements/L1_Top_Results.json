@@ -1,0 +1,116 @@
+{
+    "L1_01": {
+        "num": 1,
+        "mass": 110.8,
+        "frequency": 271.53,
+        "youngs_modulus": 147.1549518
+    },
+    "L1_03": {
+        "num": 3,
+        "mass": 112.6,
+        "frequency": 270.65,
+        "youngs_modulus": 148.5778038
+    },
+    "L1_04": {
+        "num": 4,
+        "mass": 117.6,
+        "frequency": 270.65,
+        "youngs_modulus": 155.1753972
+    },
+    "L1_05": {
+        "num": 5,
+        "mass": 123.4,
+        "frequency": 266.25,
+        "youngs_modulus": 157.5773794
+    },
+    "L1_06": {
+        "num": 6,
+        "mass": 110.1,
+        "frequency": 279.45,
+        "youngs_modulus": 154.8798888
+    },
+    "L1_07": {
+        "num": 7,
+        "mass": 114.8,
+        "frequency": 274.7,
+        "youngs_modulus": 156.0481729
+    },
+    "L1_08": {
+        "num": 8,
+        "mass": 113.7,
+        "frequency": 275.4,
+        "youngs_modulus": 155.3416156
+    },
+    "L1_09": {
+        "num": 9,
+        "mass": 111.9,
+        "frequency": 270.65,
+        "youngs_modulus": 147.6541407
+    },
+    "L1_10": {
+        "num": 10,
+        "mass": 111.3,
+        "frequency": 272.85,
+        "youngs_modulus": 149.2596991
+    },
+    "L1_11": {
+        "num": 11,
+        "mass": 116.9,
+        "frequency": 271.97,
+        "youngs_modulus": 155.7600202
+    },
+    "L1_12": {
+        "num": 12,
+        "mass": 112.1,
+        "frequency": 274.9,
+        "youngs_modulus": 152.600014
+    },
+    "L1_13": {
+        "num": 13,
+        "mass": 115.9,
+        "frequency": 273.2,
+        "youngs_modulus": 155.8275732
+    },
+    "L1_14": {
+        "num": 14,
+        "mass": 112.0,
+        "frequency": 269.03,
+        "youngs_modulus": 146.0222134
+    },
+    "L1_15": {
+        "num": 15,
+        "mass": 112.3,
+        "frequency": 277.6,
+        "youngs_modulus": 155.8899655
+    },
+    "L1_16": {
+        "num": 16,
+        "mass": 113.4,
+        "frequency": 272.5,
+        "youngs_modulus": 151.6860174
+    },
+    "L1_17": {
+        "num": 17,
+        "mass": 113.2,
+        "frequency": 276.9,
+        "youngs_modulus": 156.3478162
+    },
+    "L1_18": {
+        "num": 18,
+        "mass": 113.5,
+        "frequency": 274.17,
+        "youngs_modulus": 153.6863183
+    },
+    "L1_19": {
+        "num": 19,
+        "mass": 115.9,
+        "frequency": 271.0,
+        "youngs_modulus": 153.3280099
+    },
+    "L1_20": {
+        "num": 20,
+        "mass": 111.7,
+        "frequency": 278.57,
+        "youngs_modulus": 156.142577
+    }
+}
