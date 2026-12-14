@@ -1,0 +1,162 @@
+{
+    "L1_01": {
+        "num": 1,
+        "mass": 110.8,
+        "frequency": 272.2155218132712,
+        "freq_error": 0.8680043993801236,
+        "youngs_modulus": 124.1192506649061,
+        "youngs_modulus_error": 0.7915496875950034
+    },
+    "L1_02": {
+        "num": 2,
+        "mass": NaN,
+        "frequency": NaN,
+        "freq_error": NaN,
+        "youngs_modulus": NaN,
+        "youngs_modulus_error": NaN
+    },
+    "L1_03": {
+        "num": 3,
+        "mass": 112.6,
+        "frequency": 271.1790534634035,
+        "freq_error": 0.8996789371501412,
+        "youngs_modulus": 125.17692701309092,
+        "youngs_modulus_error": 0.8305880798131539
+    },
+    "L1_04": {
+        "num": 4,
+        "mass": 117.6,
+        "frequency": 271.0222075851999,
+        "freq_error": 0.77863007851104,
+        "youngs_modulus": 130.58421808020532,
+        "youngs_modulus_error": 0.7503208012511625
+    },
+    "L1_05": {
+        "num": 5,
+        "mass": 123.4,
+        "frequency": 266.8711855945984,
+        "freq_error": 0.9546633074224812,
+        "youngs_modulus": 132.8593563013807,
+        "youngs_modulus_error": 0.9505406305000896
+    },
+    "L1_06": {
+        "num": 6,
+        "mass": 110.1,
+        "frequency": 279.6098402392109,
+        "freq_error": 0.8907048772638693,
+        "youngs_modulus": 130.12652611660718,
+        "youngs_modulus_error": 0.829043293857671
+    },
+    "L1_07": {
+        "num": 7,
+        "mass": 114.8,
+        "frequency": 275.8658073429013,
+        "freq_error": 1.1732899436924304,
+        "youngs_modulus": 132.07215104087672,
+        "youngs_modulus_error": 1.1234369938821336
+    },
+    "L1_08": {
+        "num": 8,
+        "mass": 113.7,
+        "frequency": 276.39137563145545,
+        "freq_error": 1.0772871543515137,
+        "youngs_modulus": 131.30554111350452,
+        "youngs_modulus_error": 1.0235758797725265
+    },
+    "L1_09": {
+        "num": 9,
+        "mass": 111.9,
+        "frequency": 271.31434094174097,
+        "freq_error": 1.20539569931181,
+        "youngs_modulus": 124.522892660157,
+        "youngs_modulus_error": 1.1064609320496632
+    },
+    "L1_10": {
+        "num": 10,
+        "mass": 111.3,
+        "frequency": 273.66126695491494,
+        "freq_error": 0.9813303321813132,
+        "youngs_modulus": 126.00722433003638,
+        "youngs_modulus_error": 0.9037063424062248
+    },
+    "L1_11": {
+        "num": 11,
+        "mass": 116.9,
+        "frequency": 272.01047316173725,
+        "freq_error": 0.78462182994567,
+        "youngs_modulus": 130.7553228030264,
+        "youngs_modulus_error": 0.7543347832187722
+    },
+    "L1_12": {
+        "num": 12,
+        "mass": 112.1,
+        "frequency": 274.9267491328773,
+        "freq_error": 0.7933211599518921,
+        "youngs_modulus": 128.08940858250088,
+        "youngs_modulus_error": 0.7392226366820966
+    },
+    "L1_13": {
+        "num": 13,
+        "mass": 115.9,
+        "frequency": 273.4442671923049,
+        "freq_error": 0.733370895208411,
+        "youngs_modulus": 131.00705854551805,
+        "youngs_modulus_error": 0.7027155097501419
+    },
+    "L1_14": {
+        "num": 14,
+        "mass": 112.0,
+        "frequency": 269.0656190645789,
+        "freq_error": 0.745455990543301,
+        "youngs_modulus": 122.5767358352672,
+        "youngs_modulus_error": 0.6792065247675694
+    },
+    "L1_15": {
+        "num": 15,
+        "mass": 112.3,
+        "frequency": 277.56592200762657,
+        "freq_error": 0.7333111394783414,
+        "youngs_modulus": 130.79334898907686,
+        "youngs_modulus_error": 0.6910950673601277
+    },
+    "L1_16": {
+        "num": 16,
+        "mass": 113.4,
+        "frequency": 272.40232559353905,
+        "freq_error": 0.7329205966108736,
+        "youngs_modulus": 127.20620337334468,
+        "youngs_modulus_error": 0.6845172578160047
+    },
+    "L1_17": {
+        "num": 17,
+        "mass": 113.2,
+        "frequency": 276.99407156605986,
+        "freq_error": 0.7329769480925354,
+        "youngs_modulus": 131.2988702420315,
+        "youngs_modulus_error": 0.6948816243892078
+    },
+    "L1_18": {
+        "num": 18,
+        "mass": 113.5,
+        "frequency": 274.13528602502964,
+        "freq_error": 0.7343884293902977,
+        "youngs_modulus": 128.94347099633765,
+        "youngs_modulus_error": 0.6908603012637186
+    },
+    "L1_19": {
+        "num": 19,
+        "mass": 115.9,
+        "frequency": 271.14802891115073,
+        "freq_error": 0.7848905727795882,
+        "youngs_modulus": 128.81604281030442,
+        "youngs_modulus_error": 0.7457660528132415
+    },
+    "L1_20": {
+        "num": 20,
+        "mass": 111.7,
+        "frequency": 278.61004880490367,
+        "freq_error": 0.734122051434123,
+        "youngs_modulus": 131.07514295513687,
+        "youngs_modulus_error": 0.6907514876150612
+    }
+}
