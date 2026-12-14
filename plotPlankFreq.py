@@ -2,22 +2,31 @@
 import matplotlib.pyplot as plt
 import json
 import numpy as np
+import sys
+
+layer = sys.argv[1]
 
 # Load JSON file
-with open("L2_Top_Results.json", "r") as file:
+with open(f"{layer}_Top_Results.json", "r") as file:
     data = json.load(file)
 
 # Extract values
 mass = np.array([
     plank["mass"] for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["frequency"])
 ], dtype=float)
 
 freq = np.array([
     plank["frequency"] for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["frequency"])
 ], dtype=float)
 
 # Assign bin-size as freq error (Hz)
-freq_err = np.full_like(freq, 0.73)
+# freq_err = np.full_like(freq, 0.73)
+freq_err = np.array([
+    plank["freq_error"] for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["frequency"])
+], dtype=float)
 
 # Weighted linear fit
 slope, intercept = np.polyfit(
@@ -55,12 +64,12 @@ plt.plot(
 )
 
 # Labels
-plt.title("Mean Frequency of L2 Planks (Top)")
+plt.title(f"Mean Frequency of {layer} Planks (Top)")
 plt.xlabel("mass (g)")
 plt.ylabel("Frequency (Hz)")
-plt.ylim(80, 120) # Change for each plank
+plt.ylim(freq.min() - 20, freq.max() + 20) # Change for each plank
 plt.legend()
 
 plt.tight_layout()
-plt.savefig("L2_Top_freq_scatter.png", dpi=300)
+plt.savefig(f"{layer}_Top_freq_scatter.png", dpi=300)
 plt.show()

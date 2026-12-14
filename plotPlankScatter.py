@@ -1,23 +1,32 @@
 import matplotlib.pyplot as plt 
 import json
 import numpy as np
+import sys
+
+layer = sys.argv[1]
 
 # Load JSON file
-with open("L2_Top_Results.json", "r") as file:
+with open(f"{layer}_Top_Results.json", "r") as file:
     data = json.load(file)
 
 # Extract Young's modulus values
 mass = np.array([
     plank["mass"]
     for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["youngs_modulus"])
 ], dtype=float)
 
 Y = np.array([
     plank["youngs_modulus"]
     for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["youngs_modulus"])
 ], dtype=float)
 
-y_unc = np.full_like(Y, 2.0) # evaluated from max propagated error in spreadsheets
+# y_unc = np.full_like(Y, 2.0) # evaluated from max propagated error in spreadsheets
+y_unc = np.array([
+    plank["youngs_modulus_error"] for plank in data.values()
+    if not np.isnan(plank["mass"]) and not np.isnan(plank["youngs_modulus"])
+], dtype=float)
 
 # Plot data with uncertainties
 plt.errorbar(
@@ -26,10 +35,10 @@ plt.errorbar(
 )
 
 # Add titles and labels
-plt.title("Young's Modulus of L2 Planks (Top)")
+plt.title(f"Young's Modulus of {layer} Planks (Top)")
 plt.xlabel("mass (g)")
 plt.ylabel("Young's Modulus (GPa)")
-plt.ylim(130,170)
+plt.ylim(Y.min() - 20, Y.max() + 20)
 
 # Fit linear trend line
 slope, intercept = np.polyfit(mass, Y, 1, w=1/y_unc)
@@ -58,4 +67,4 @@ plt.plot(
 plt.legend()
 
 # Display the plot
-plt.savefig("L2_Top_ym_scatter.png",dpi=300)
+plt.savefig(f"{layer}_Top_ym_scatter.png",dpi=300)
